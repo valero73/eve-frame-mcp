@@ -1,0 +1,15 @@
+{
+  "bind_host": "127.0.0.1",
+  "port": 48080,
+  "allowed_host_headers": [],
+  "allowed_origins": [],
+  "max_long_edge": 1280,
+  "jpeg_quality": 80,
+  "refuse_if_overlapped": true,
+  "max_request_bytes": 65536,
+  "auth_fail_limit": 5,
+  "auth_fail_window_seconds": 60,
+  "auth_lockout_seconds": 300,
+  "access_log_max_bytes": 262144,
+  "access_log_backups": 3
+}
